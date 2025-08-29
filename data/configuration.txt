@@ -1,0 +1,2 @@
+USERS_JSON_PATH = C:/Users/davi.crisostomo/Projects/settlement_java_api_sqlite/data/users.json
+SETTLEMENT_FOLDERS_DIRECTORY = /Users/davipayroc/Projects/settlement_java_api_sqlite/data/settlement_files

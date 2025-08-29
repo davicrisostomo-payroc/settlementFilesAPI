@@ -1,0 +1,1 @@
+{"settlementFile": "OMAP.PINDEBIT.SETTLMNT.01252025.155644.TXT","includedTerminals": ["4398001"],"includedMerchants":["Helix Pay"],"includedPayrocMIDs":["403903000253691"],"summary": "dbaName,terminalNumber,payrocMID,sales,totalSales,refunds,totalRefunds,netTotal\nHelix Pay,4398001,403903000253691,7,USD 87.07,0,USD 0.00,USD 87.07"}
